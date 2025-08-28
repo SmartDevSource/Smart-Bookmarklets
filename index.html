@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Bookmarklets - Boost Your Browsing</title>
+    <link rel="stylesheet" href="./styles/main.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">💻 Smart Bookmarklets</div>
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">🇺🇸 English</button>
+                    <button class="lang-btn" data-lang="fr">🇫🇷 Français</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1 data-en="Supercharge Your Browser" data-fr="Boostez Votre Navigateur">Supercharge Your Browser</h1>
+            <p data-en="Some powerful bookmarklets to enhance your web browsing experience with translation and text automation capabilities."
+                data-fr="Quelques bookmarklets puissants pour améliorer votre expérience de navigation avec des capacités de traduction et d'automatisation de texte.">
+                Some powerful bookmarklets to enhance your web browsing experience with translation and text automation
+                capabilities.
+            </p>
+            <a href="#bookmarklets" class="cta-button" data-en="Browse" data-fr="Parcourir">Browse</a>
+        </div>
+    </section>
+
+    <section id="bookmarklets" class="bookmarklets">
+        <div class="container">
+            <h2 data-en="Bookmarklets" data-fr="Bookmarklets">Bookmarklets</h2>
+
+            <!-- WhatsApp | Telegram Text Translator -->
+            <a class="step" draggable="true" id="whatsapp-telegram-translator" title="Drag me to your bookmarks bar!">
+                <p data-en="This tool lets you translate the text of your contacts on WhatsApp and Telegram. Over 16 languages are supported in total."
+                    data-fr="Cet outil permet de traduire le texte de vos interlocuteurs sur WhatsApp et Telegram. Plus de 16 langues différentes sont disponibles au total.">
+                    This tool lets you translate the text of your contacts on WhatsApp and Telegram. Over 16 languages
+                    are supported in total.
+                </p>
+                <p class="installation-hint"
+                    data-en="Alternative: Right-click the box above and select 'Bookmark this link'."
+                    data-fr="Alternative : Clic droit sur le bloc ci-dessus et sélectionnez 'Ajouter aux favoris'.">
+                    Alternative: Right-click the box above and select "Bookmark this link".
+                </p>
+            </a>
+
+            <!-- ChatGPT Auto Prompt -->
+            <a class="step" draggable="true" id="chatgpt-auto-prompt" title="Drag me to your bookmarks bar!">
+                <p data-en="This tool lets you keep a pre-written prompt in memory. There are two text fields available so you can maintain a fixed starting prompt and modify variables in the request."
+                    data-fr="Cet outil permet de garder en mémoire un prompt préécrit. Il y a deux champs de texte disponibles afin de conserver un prompt de départ fixe et modifier certaines données à insérer dans la requête.">
+                    This tool lets you keep a pre-written prompt in memory. There are two text fields available so you
+                    can maintain a fixed starting prompt and modify variables in the request.
+                </p>
+                <p class="installation-hint"
+                    data-en="Alternative: Right-click the box above and select 'Bookmark this link'."
+                    data-fr="Alternative : Clic droit sur le bloc ci-dessus et sélectionnez 'Ajouter aux favoris'.">
+                    Alternative: Right-click the box above and select "Bookmark this link".
+                </p>
+            </a>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-en="© 2025 Smart Bookmarklets. Enhance your browsing experience."
+                data-fr="© 2025 Smart Bookmarklets. Améliorez votre expérience de navigation.">
+                © 2025 Smart Bookmarklets. Enhance your browsing experience.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./src/bookmarklets.js"></script>
+    <script src="./src/main.js"></script>
+
+    <!-- Custom Alert -->
+    <div id="custom-alert" class="custom-alert hidden" style="display:none;" aria-hidden="true">
+        <div class="custom-alert-content" role="dialog" aria-modal="true" aria-labelledby="custom-alert-message">
+            <span id="custom-alert-message"></span>
+            <button id="custom-alert-close" type="button">OK</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
